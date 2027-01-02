@@ -58,3 +58,13 @@ pulsebi-offline-dashboard/
 ├── package.json
 ├── tsconfig.json
 └── vite.config.ts
+```
+
+## 📸 Screenshots
+
+![Dashboard screenshot 1](Screenshot/Screenshot%202027-01-02%20085909.png)
+![Dashboard screenshot 2](Screenshot/Screenshot%202027-01-02%20085940.png)
+![Dashboard screenshot 3](Screenshot/Screenshot%202027-01-02%20085956.png)
+![Dashboard screenshot 4](Screenshot/Screenshot%202027-01-02%20090026.png)
+![Dashboard screenshot 5](Screenshot/Screenshot%202027-01-02%20090042.png)
+![Dashboard screenshot 6](Screenshot/Screenshot%202027-01-02%20090121.png)
